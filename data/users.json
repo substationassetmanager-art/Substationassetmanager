@@ -1,0 +1,9 @@
+[
+  {
+    "passwordHash": "Lokesh@1234",
+    "role": "admin",
+    "createdAt": "2026-07-01T08:24:34.015Z",
+    "username": "Lokesh Garg",
+    "id": "admin_lokesh"
+  }
+]

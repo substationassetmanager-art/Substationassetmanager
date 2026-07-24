@@ -1,0 +1,97 @@
+[
+  {
+    "substations": [
+      {
+        "updatedAt": "2026-07-22T14:22:53.182Z",
+        "panels": [
+          {
+            "updatedAt": "2026-07-22T14:22:53.182Z",
+            "id": "panel_1782895247450",
+            "name": "Gen Bus-01",
+            "feeders": [
+              {
+                "remoteCloseStopTb": "",
+                "voltageLevel": "11 kV",
+                "dcsStartStopTb": "",
+                "dcsStopTb": "",
+                "marshallingBoxAvailable": "Yes",
+                "feedingBatteryCharger": "",
+                "remoteStart": "",
+                "feederNo": "01",
+                "lcsStartTb": "",
+                "fieldAmmeterTb": "",
+                "type": "Incomer",
+                "sfuMccbMcbRating": "",
+                "tripFeedbackDcsTb": "",
+                "name": "STG-1 IC-1",
+                "id": "feeder_1782895278575",
+                "additionalSettings": "",
+                "fuses": [],
+                "runFeedbackDcsTb": "",
+                "remoteStop": "",
+                "currentRating": "2000",
+                "lcsStopTb": "",
+                "lcsStartStopTb": "",
+                "dcsStartTb": "",
+                "feedingUps": "",
+                "fuseRating": "",
+                "updatedAt": "2026-07-22T14:22:53.182Z"
+              },
+              {
+                "lcsStopTb": "",
+                "lcsStartStopTb": "",
+                "charger1Source2": "",
+                "currentRating": "125A",
+                "dcsStartTb": "",
+                "feedingUps": "",
+                "charger2Source2": "",
+                "updatedAt": "2026-07-15T15:20:48.046Z",
+                "fuseRating": "",
+                "sfuMccbMcbRating": "",
+                "tripFeedbackDcsTb": "",
+                "type": "Battery charger",
+                "additionalSettings": "",
+                "id": "feeder_1784040269751",
+                "name": "SRU",
+                "batteryBank2AhRating": "",
+                "runFeedbackDcsTb": "",
+                "chargerSourceType": "Single Source",
+                "remoteStop": "",
+                "batteryBank1AhRating": "125Ah",
+                "feederNo": "Battery charger",
+                "lcsStartTb": "",
+                "charger1Source1": "",
+                "charger2Source": "2",
+                "fieldAmmeterTb": "",
+                "installedYear": "2016",
+                "charger1Source": "1",
+                "remoteCloseStopTb": "",
+                "voltageLevel": "125V",
+                "batteryBank2CellCount": "",
+                "dcsStartStopTb": "",
+                "dcsStopTb": "",
+                "batteryBank1CellCount": "86",
+                "manufacturerDetail": "Chhabi",
+                "outputType": "Common output",
+                "batteryBankType": "Single battery bank",
+                "feedingBatteryCharger": "",
+                "remoteStart": "",
+                "charger2Source1": ""
+              }
+            ],
+            "controlSupplyType": "DC",
+            "diodeORingProvided": false,
+            "description": ""
+          }
+        ],
+        "id": "sub_1782895229179",
+        "name": "Old Switch Gear",
+        "location": "Old TPS"
+      }
+    ],
+    "description": "",
+    "name": "TPS",
+    "id": "unit_1782895204108",
+    "updatedAt": "2026-07-22T14:22:53.182Z"
+  }
+]

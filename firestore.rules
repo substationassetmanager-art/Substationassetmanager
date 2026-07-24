@@ -1,0 +1,33 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Enforce basic string ID checking to prevent excessive document path sizes
+    function isValidId(id) {
+      return id is string && id.size() > 0 && id.size() <= 128;
+    }
+
+    match /units/{unitId} {
+      allow get: if isValidId(unitId);
+      allow list: if true;
+      allow write: if isValidId(unitId);
+    }
+
+    match /users/{userId} {
+      allow get: if isValidId(userId);
+      allow list: if true;
+      allow write: if isValidId(userId);
+    }
+
+    match /signup_requests/{requestId} {
+      allow get: if isValidId(requestId);
+      allow list: if true;
+      allow write: if isValidId(requestId);
+    }
+
+    match /notifications/{notificationId} {
+      allow get: if isValidId(notificationId);
+      allow list: if true;
+      allow write: if isValidId(notificationId);
+    }
+  }
+}

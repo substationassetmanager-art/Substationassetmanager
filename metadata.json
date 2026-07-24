@@ -1,0 +1,8 @@
+{
+  "name": "IOCL Mathura Substation Asset Manager",
+  "description": "Exhaustive asset tracking application for substation units, panels, and feeders, using Google Sheets and Google Drive for cloud synchronization.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

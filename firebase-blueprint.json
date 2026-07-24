@@ -1,0 +1,74 @@
+{
+  "entities": {
+    "Unit": {
+      "title": "Substation Unit",
+      "description": "Represents an IOCL Substation production unit containing its full hierarchy of substations, panels, and feeders.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "substations": { "type": "array" }
+      },
+      "required": ["id", "name", "updatedAt"]
+    },
+    "UserAccount": {
+      "title": "User Account",
+      "description": "Represents a user credential and identity registered on the system.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "username": { "type": "string" },
+        "passwordHash": { "type": "string" },
+        "role": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "username", "passwordHash", "role", "createdAt"]
+    },
+    "SignupRequest": {
+      "title": "Signup Request",
+      "description": "A registration request awaiting administrator review.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "username": { "type": "string" },
+        "password": { "type": "string" },
+        "requestedRole": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "username", "password", "requestedRole", "createdAt"]
+    },
+    "Notification": {
+      "title": "Notification",
+      "description": "A system event log, user action update, or alert message.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "text": { "type": "string" },
+        "timestamp": { "type": "string", "format": "date-time" },
+        "read": { "type": "boolean" },
+        "user": { "type": "string" }
+      },
+      "required": ["id", "text", "timestamp", "read"]
+    }
+  },
+  "firestore": {
+    "/units/{unitId}": {
+      "schema": { "$ref": "#/entities/Unit" },
+      "description": "Production units containing equipment hierarchy."
+    },
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserAccount" },
+      "description": "User login accounts and operational roles."
+    },
+    "/signup_requests/{requestId}": {
+      "schema": { "$ref": "#/entities/SignupRequest" },
+      "description": "Pending user signup requests."
+    },
+    "/notifications/{notificationId}": {
+      "schema": { "$ref": "#/entities/Notification" },
+      "description": "System event audit trail and notification log."
+    }
+  }
+}
